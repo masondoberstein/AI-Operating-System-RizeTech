@@ -207,7 +207,8 @@ AI-Operating-System-RizeTech/
 │
 ├── 2-connections/                   ← CONNECTIONS: the tools and software it can reach
 │   ├── connections.md               ← Every tool and piece of software, and whether it's connected
-│   └── _tool-guide-template.md      ← One guide per connected tool, so it never re-learns it
+│   ├── _tool-guide-template.md      ← One guide per connected tool, so it never relearns it
+│   └── microsoft/                   ← Ready made guides for Microsoft 365, Power Platform, Azure, admin
 │
 ├── 3-capabilities/                  ← CAPABILITIES: the work it can do
 │   ├── tasks-to-automate.md         ← Every task you want off your plate, and how far along it is
@@ -246,7 +247,7 @@ AI-Operating-System-RizeTech/
 |---|---|
 | `CLAUDE.md` | The brain. The first thing Claude reads every time: who you are, how you work, what it can do. |
 | `1-context/` | Everything about you, already organized: you, your job, your company, your team, your priorities by quarter, how your processes work, your SOPs, meetings, and documents, how you write, every decision, and every `/grill-me` interview. Each file comes with headings so you can see what goes where. |
-| `2-connections/` | The tools and software your AI OS can reach, plus a short guide for each one it's connected to (a template shows what goes in one). |
+| `2-connections/` | The tools and software your AI OS can reach, plus a short guide for each one it's connected to (a template shows what goes in one). `microsoft/` comes with a guide for every Microsoft tool Claude can reach, from Outlook and Excel to Power Automate and Azure, and a list of the few it can't. |
 | `3-capabilities/` | Your list of tasks to automate (with how far along each one is), step by step instructions for jobs you repeat, and small scripts that do one job each. Your skills live in `.claude/skills/`. |
 | `4-cadence/` | Your rhythm (what to do daily, weekly, monthly, quarterly), everything that runs on a schedule, and your `/audit` report cards. |
 | `company-kit/` | The empty starting point for a company's shared layer. Only whoever sets up AI for the company uses it, through `/setup-company`. |

@@ -2,6 +2,10 @@
 
 Which version of the AI Operating System - RizeTech this folder started from is in `.claude/VERSION`. Your copy is yours: later versions of the starter never change it.
 
+## 2.3.0 (2026-12-02)
+
+- New `2-connections/microsoft/`: a ready made guide for every Microsoft tool your AI OS can reach. `README.md` is the map: the three Microsoft websites (Microsoft 365, Azure, admin center), the words you'll hear, the ways Claude gets in, and the order to connect. Guides for Outlook, Teams, OneDrive, SharePoint, Word, Excel and PowerPoint, OneNote, Planner and To Do, Bookings, Forms, Copilot, Power Automate, Power Apps, Dataverse, Power Pages, Copilot Studio, Azure (basics, App Service, Functions, databases), the admin center, and Entra. `cant-connect.md` lists the apps with no way in (Loop, Whiteboard, Visio, with Sway not checked). Main facts checked against Microsoft Learn. Claude rechecks each tool the first time it connects.
+
 ## 2.2.0 (2026-11-23)
 
 - `guides/START-HERE.md` rewritten as a step by step guide anyone can follow: accounts, VS Code, Git (Windows and Mac), Claude Code sign in, your copy with the Clone Repository button, phone (Remote Control and cloud), company layer, then /onboard and what's next. Screenshots with arrows in `guides/images/`. New tables for the one time pop ups and for what IT approves.
